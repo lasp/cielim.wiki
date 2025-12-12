@@ -1,10 +1,10 @@
 # Cielim
 
+An open-source, high-performance, photorealistic camera emulator for space applications. Cielim is developed by the [Laboratory for Atmospheric and Space Physics](https://lasp.colorado.edu/) (LASP) at the University of Colorado Boulder for research in astrodynamics and spacecraft mission development and analysis.
+
 <img width="256" height="256" alt="11-204T18_16_02 018" src="https://github.com/user-attachments/assets/efaf9ac1-0068-4cdb-9984-b4ef3b7b4978" />
 <img width="225" height="256" alt="deimos_cielim2 (2)" src="https://github.com/user-attachments/assets/5a206aa5-78e8-461c-926a-a18b7b221b3c" />
 <img width="256" height="256" alt="11-185T02_34_01 932" src="https://github.com/user-attachments/assets/91175747-c53b-4fb2-8b6a-5bf02baa89e1" />
-
-An open-source, high-performance, photorealistic camera emulator for space applications. Cielim is developed by the [Laboratory for Atmospheric and Space Physics](https://lasp.colorado.edu/) (LASP) at the University of Colorado Boulder for research in astrodynamics and spacecraft mission development and analysis.
 
 ---
 
