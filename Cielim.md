@@ -10,19 +10,30 @@ Cielim is a camera emulation tool that models both the space environment and cam
 
 ---
 
-[Build & Install](https://github.com/lasp/cielim/wiki/Install-and-Build)
-Get started with Cielim
+### Build & Install
+
+**[Get started with Cielim](https://github.com/lasp/cielim/wiki/Install-and-Build)**
+
 Setup dependencies, build from source, and run your first simulation
+
 </td>
 <td width="33%" align="center">
-[Verification & Performance](https://github.com/lasp/cielim/wiki/Validation-and-Performance)
-Validate your setup
-Testing frameworks, benchmarks, and performance metrics
+
+### Verification & Performance
+
+**[Testing and Validation](https://github.com/lasp/cielim/wiki/Validation-and-Performance)**
+
+Compare images to real data, run testing suites
+
 </td>
 <td width="33%" align="center">
-[Collaboration](https://github.com/lasp/cielim/wiki/Collaborating)
-Contributing to Cielim
+
+### Collaboration
+
+**[Contributing to Cielim](https://github.com/lasp/cielim/wiki/Collaborating)**
+
 Coding standards, development workflow, and community guidelines
+
 </td>
 </tr>
 </table>
