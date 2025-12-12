@@ -12,54 +12,6 @@ Cielim is a combination of the word "Ciel" meaning sky in French, and "im" which
 
 ---
 
-## Pre-commit
-
-Pre-commit is a tool used to automate code formatting for easy reading, allowing reviewers to focus on architecture rather than simple nitpicks.
-
-### Installing pre-commit
-
-Verify pre-commit is installed:
-```bash
-$ pre-commit --version
-pre-commit 3.6.2
-```
-
-If using python virtual environments, activate your environment to use pre-commit.
-
-Then run `pre-commit install` to set up the git hook scripts (must be run inside the repo):
-```bash
-$ pre-commit install
-pre-commit installed at .git/hooks/pre-commit
-```
-
-Now `pre-commit` will run automatically whenever you run `git commit`.
-
-When `pre-commit` edits your files, you'll need to add those changes to your commit and commit again.
-
-### Manually Running pre-commit
-
-To manually run pre-commit on specific files:
-```bash
-$ pre-commit run --files <file>
-```
-
-Note: Run this command inside the directory containing the file.
-
-### Formatting Exceptions
-
-To exclude a section of Python code from formatting, wrap it with `# fmt: off` and `# fmt: on`:
-
-```python
-# fmt: off
-custom_formatting = [
-    0, 1, 2,
-    3, 4, 5,
-    6, 7, 8
-]
-# fmt: on
-```
-
----
 
 ## Troubleshooting
 
