@@ -19,7 +19,7 @@ These are **guidelines, not strict rules**. Rather than prohibiting specific pat
 
 **Most importantly: be consistent.** Follow these guidelines whenever possible. However, when editing existing code written by others, match the established conventions in that codebase.
 
-## ## Branches
+## Branches
 
 -   Branches should be named `feature/XXX--short-desc` or `hotfix/short-desc`, where "XXX" is the associated 
     Github project ticket.
@@ -53,7 +53,7 @@ These are **guidelines, not strict rules**. Rather than prohibiting specific pat
 -   Before merging a PR, the following requirements must be met. These requirements ensure that history is effectively 
 linear, which aids readability and makes `git bisect` more useful and easier to reason about.
     
-    -   At least one (perferably two) reviewers have approved the PR.
+    -   At least one (preferably two) reviewers have approved the PR.
     -   No outstanding review comments have been left unresolved.
     -   The branch passes continuous integration.
     -   The branch has been rebased onto the current `develop` branch.
@@ -72,53 +72,6 @@ The following three articles describe in greater detail the ideals to which this
 -   [How to write a good commit message](https://chris.beams.io/posts/git-commit/)
 -   [Telling Stories Through Your Commits](https://blog.mocoso.co.uk/talks/2015/01/12/telling-stories-through-your-commits/)
 -   [How to Make Your Code Reviewer Fall in Love with You](https://mtlynch.io/code-review-love/)
-
-# Coding Guidelines
-
-## Motivation
-
-Coding style is important. A clean, consistent style leads to code that
-is more readable, debuggable, and maintainable. To this end, we
-prescribe (and proscribe) a variety of practices. Our goal is to
-encourage agile but reasoned development of code that can be easily
-understood by others.
-
-**C/C++ foundational guidelines**: this document uses as its foundation
-the coding guidelines developed by Stroustrup and Sutter.
-
-This foundational set of guidelines is extensive and
-where the Ceilim document is silent these guidelines will prevail.
-
-These are guidelines, not rules. With very few exceptions, this document
-does not completely ban any particular C/C++ or Python pattern or
-feature, but rather describes best practice, to be used in the large
-majority of cases. When deviating from the guidelines given here, just
-be sure to consider your options carefully, and to document your
-reasoning, in the code.
-
-Above all else, be consistent. Follow this guide whenever possible, but
-if you are editing a package written by someone else, follow the
-existing stylistic conventions in that package (unless you are
-retrofitting the whole package to follow this guide, for which you
-deserve an award).
-
-## What about non-conforming code?
-
-Some Basilisk code was written prior to the release (and updates) of
-this style guide. Thus, the codebase may contain code that doesn’t
-conform to this guide. The following advice is intended for the
-developer working with non-conforming code:
-
-1.  All new code should conform to this guide.
-2.  Unless you have copious free time, don’t undertake converting the
-    existing codebase to conform to this guide.
-3.  If you are the author of a non-conforming package, try to find time
-    to update the code to conform.
-4.  If you are doing minor edits to non-conforming code, follow the
-    existing stylistic conventions in that code (if any). Don’t mix
-    styles.
-5.  If you are doing major work on non-conforming code, take the
-    opportunity to re-style it to conform to this guide.
 
 ## Naming
 
