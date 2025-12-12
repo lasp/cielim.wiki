@@ -1,3 +1,8 @@
+# Running tests
+
+Cielim contains a suite of unit tests. In your local python environement, navigate to `cielim/Source/cielim-python` and run `pytest`
+Tests requiring support-data will be skipped if the data is not found
+
 # Radiometric accuracy
 
 Cielim aims to be photo-metrically accurate, with no free parameters that need to be tuned by the user.
