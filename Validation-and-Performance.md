@@ -1,4 +1,8 @@
 # Deimos Flyby
+
+Left: Cielim images
+Right: EMM images
+
 <img width="307" height="336" alt="deimos_real2 (2)" src="https://github.com/user-attachments/assets/dc42922b-a1bc-485c-87fa-cc76ffa87fc4" />
 <img width="296" height="336" alt="deimos_cielim2 (2)" src="https://github.com/user-attachments/assets/ef54168b-8021-47c1-8583-9d28e4c986c8" />
 
@@ -8,9 +12,13 @@
 
 # Vesta
 
-<img width="340" height="340" alt="11-185T02_34_01 932" src="https://github.com/user-attachments/assets/50c1f5df-bf13-4684-88f1-fe90afa01164" />
+Left: Cielim images
+Right: Dawn images
+
 <img width="340" height="340" alt="11185023401" src="https://github.com/user-attachments/assets/23b40935-6d33-4ab2-bbea-61f428faa82e" />
+<img width="340" height="340" alt="11-185T02_34_01 932" src="https://github.com/user-attachments/assets/50c1f5df-bf13-4684-88f1-fe90afa01164" />
 
 
-<img width="340" height="340" alt="11-204T18_16_02 018" src="https://github.com/user-attachments/assets/02aa4dec-c227-41e3-91b9-ef74863544e2" />
 <img width="340" height="340" alt="11204181602" src="https://github.com/user-attachments/assets/bf8bd58e-44bd-48d9-8576-adbde1b81321" />
+<img width="340" height="340" alt="11-204T18_16_02 018" src="https://github.com/user-attachments/assets/02aa4dec-c227-41e3-91b9-ef74863544e2" />
+
