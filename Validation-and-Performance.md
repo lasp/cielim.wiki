@@ -1,3 +1,14 @@
+# Radiometric accuracy
+
+Cielim aims to be photo-metrically accurate, with no free parameters that need to be tuned by the user.
+These images are all generated using the mission data:
+
+* Position of the bodies and camera from Spice
+* Publicly available shape models and albedo maps
+* Camera parameters from published papers
+* Exposure time and camera parameters from the corresponding FITS files
+
+
 # Deimos Flyby
 
 Left: EMM images
