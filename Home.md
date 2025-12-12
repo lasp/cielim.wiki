@@ -82,7 +82,7 @@ To generate project files for your IDE, either double-click the `.uproject` file
 
 ## Packaging as Standalone Build
 
-Follow the Unreal Documentation guide for [[Releasing Your Project](https://docs.unrealengine.com/5.2/en-US/preparing-unreal-engine-projects-for-release/)](https://docs.unrealengine.com/5.2/en-US/preparing-unreal-engine-projects-for-release/):
+Follow the Unreal Documentation guide for [Releasing Your Project](https://docs.unrealengine.com/5.2/en-US/preparing-unreal-engine-projects-for-release/):
 
 **Settings:**
 - Set build configuration to `Development` instead of `Shipping`
@@ -106,7 +106,7 @@ open cielim.app --args -myflag
 
 ## Support Data
 
-In order to run scenarios of real missions (around Vesta, Bennu, Deimos, or Saturn), download the [[support data](https://drive.google.com/drive/folders/1kdPGaJohV3WsWQdnVhGW1yMT7m-Im1FF?usp=sharing)](https://drive.google.com/drive/folders/1kdPGaJohV3WsWQdnVhGW1yMT7m-Im1FF?usp=sharing) and place it in the `cielim-python` directory.
+In order to run scenarios of real missions (around Vesta, Bennu, Deimos, or Saturn), download the [support data](https://drive.google.com/drive/folders/1kdPGaJohV3WsWQdnVhGW1yMT7m-Im1FF?usp=sharing) and place it in the `cielim-python` directory.
 
 ---
 
