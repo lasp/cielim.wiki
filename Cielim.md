@@ -8,6 +8,8 @@ An open-source, high-performance, photorealistic camera emulator for space appli
 
 Cielim is a camera emulation tool that models both the space environment and camera systems to generate photometrically calibrated images. The name combines "Ciel" (French for sky) with "im" (image).
 
+Cielim implements a TCP/IP interface using ZMQ in order to receive image requests. The image requests contain protobuffers which update the scene before rendering an image for the desired camera. This image is sent back on the socket to the client. Cielim contains a python implementation of the interface in `Source/cielim-python/cielim` 
+
 ---
 
 ### Build & Install
