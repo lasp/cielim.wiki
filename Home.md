@@ -68,5 +68,5 @@ Comprehensive unit and scenario testing ensure reliability and accuracy.
 
 ## Getting Started
 
-Ready to install? Head to the [Installation Guide](https://github.com/lasp/cielim/wiki/Home/_edit#installation) to begin using Cielim.
+Ready to install? Head to the [Installation Guide](https://github.com/lasp/cielim/wiki/Install-and-Build) to begin using Cielim.
 
