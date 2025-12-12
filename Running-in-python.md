@@ -1,5 +1,7 @@
 # Cielim Python Test Connector
 
+All python capabilities are gathered in `Source/cielim-python`
+
 The Cielim test connector enables communication with a Cielim instance to send simulation frames and request rendered images. You can create scenes manually by populating simulation data frames using the Cielim protobuf schema defined in `cielimMessage.proto`.
 
 Be sure to install the python requirements listed in `requirements.txt`
