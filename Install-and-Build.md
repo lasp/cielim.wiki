@@ -17,7 +17,7 @@ To build this project, install [**Unreal Engine 5.6**](https://www.unrealengine.
 - Autoconf
 - Libtool
 - Make
-- CMake (3.0 or higher)
+- CMake (3.5 or higher)
 - Python (3.0 or higher)
 
 #### Mac
