@@ -10,7 +10,7 @@ git clone https://github.com/lasp/cielim.git --recurse-submodules
 
 ### Dependencies
 
-To build this project, install **Unreal Engine 5.6**. Additionally, the following tools need to be installed and added to your PATH environment variable:
+To build this project, install [**Unreal Engine 5.6**](https://www.unrealengine.com/en-US/download). Additionally, the following tools need to be installed and added to your PATH environment variable:
 
 #### Linux
 - Automake
