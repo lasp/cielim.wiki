@@ -50,7 +50,6 @@ Coding standards, development workflow, and community guidelines
 
 * **Real-time and faster-than-real-time simulation** capability
 * **Reconfigurable Python interface** over a high-performance C/C++ core
-* **Native Monte Carlo engine** for repeatable statistical studies
 * **Integrated unit testing and validation** support
 * **Hardware-in-the-loop compatibility** for system integration testing
 * **Cross-platform support** (Linux, Windows, macOS)
