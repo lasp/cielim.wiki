@@ -55,6 +55,12 @@ Alternatively, you can run `build.py` with no arguments to build, cook, and pack
 
 You can also cook and package Cielim from the Unreal Editor for more control over the process.
 
+Once the source code is built, if using Cielim's python capabilities, be sure to install the python project as well as the requirements:
+
+`pip install -e ".[all]"`
+`pip install -r requirements.txt`
+`pip install -r requirements_optional.txt`
+
 ### Running in Unreal Editor
 
 To run Cielim in the Unreal Editor:
