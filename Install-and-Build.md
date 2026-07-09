@@ -58,7 +58,9 @@ You can also cook and package Cielim from the Unreal Editor for more control ove
 Once the source code is built, if using Cielim's python capabilities, be sure to install the python project as well as the requirements:
 
 `pip install -e ".[all]"`
+
 `pip install -r requirements.txt`
+
 `pip install -r requirements_optional.txt`
 
 ### Running in Unreal Editor
